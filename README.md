@@ -117,7 +117,7 @@
 <!-- ===================================================================== -->
 <!-- 8. FINAL SIGNATURE                                                    -->
 <!-- ===================================================================== -->
-<img src="./assets/animations/thor-finale.gif" alt="Asgardian spires and Mjolnir lightning animation — Building intelligent solutions through code, creativity, and innovation." width="100%"/>
+<img src="./assets/animations/thor-finale.gif" alt="Asgardian spires and Mjolnir lightning animation" width="100%"/>
 
 <br/>
 
