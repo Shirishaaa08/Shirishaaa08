@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 480" width="100%" role="img" aria-label="Shirisha Vakiti — The God of Code">
+  <title>Shirisha Vakiti — The God of Code</title>
+  <desc>Thor and Asgard inspired hero introducing Shirisha Vakiti, AI &amp; ML Engineer in the Making: Forging Intelligence. Channeling Innovation.</desc>
+  <defs>
+    <style>
+  .sans { font-family: 'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif; }
+  .mono { font-family: 'Cascadia Code', 'Consolas', ui-monospace, monospace; }
+  @keyframes pulse { 0%, 100% { opacity: .45; } 50% { opacity: 1; } }
+  @keyframes floatY { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-6px); } }
+  @keyframes spinCW { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+  @keyframes spinCCW { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+  @keyframes arcFlow { to { stroke-dashoffset: -120; } }
+  @keyframes flashBolt { 0%, 72%, 100% { opacity: .25; } 75%, 82% { opacity: 1; } 86% { opacity: .4; } 90% { opacity: .95; } }
+  @keyframes scanH { 0% { transform: translateX(-140px); opacity: 0; } 15%, 85% { opacity: .85; } 100% { transform: translateX(1320px); opacity: 0; } }
+  .pulse { animation: pulse 2.8s ease-in-out infinite; }
+  .float { animation: floatY 4.4s ease-in-out infinite; }
+  .spin-cw { transform-box: fill-box; transform-origin: center; animation: spinCW 28s linear infinite; }
+  .spin-ccw { transform-box: fill-box; transform-origin: center; animation: spinCCW 20s linear infinite; }
+  .arc-flow { stroke-dasharray: 12 10; animation: arcFlow 3s linear infinite; }
+  .bolt { animation: flashBolt 3.8s ease-in-out infinite; }
+  .scan { animation: scanH 4.6s ease-in-out infinite; }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+    <linearGradient id="stormBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#080B12"/>
+      <stop offset="55%" stop-color="#0C1220"/>
+      <stop offset="100%" stop-color="#101827"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8A6A28"/>
+      <stop offset="50%" stop-color="#D6AE55"/>
+      <stop offset="100%" stop-color="#8A6A28"/>
+    </linearGradient>
+    <linearGradient id="blueBeam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4DA3FF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#4DA3FF" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#4DA3FF" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="stormGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#4DA3FF" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <filter id="glowBlue" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    
+    <clipPath id="heroClip"><rect width="1280" height="480" rx="18"/></clipPath>
+    
+  </defs>
+  <g clip-path="url(#heroClip)">
+      <rect width="1280" height="480" fill="url(#stormBg)"/>
+      <rect width="1280" height="480" fill="url(#stormGrid)"/>
+
+      <!-- Subtle Asgardian Radial Glow behind Thor -->
+      <circle cx="290" cy="245" r="240" fill="#4DA3FF" fill-opacity="0.09"/>
+      <circle cx="290" cy="245" r="145" fill="#4DA3FF" fill-opacity="0.12"/>
+      <circle cx="290" cy="232" r="198" fill="none" stroke="#D6AE55" stroke-width="2" stroke-opacity="0.7"/>
+  <circle cx="290" cy="232" r="170.3" fill="none" stroke="#4DA3FF" stroke-width="1.5" stroke-dasharray="14 10" class="spin-cw"/>
+  <circle cx="290" cy="232" r="142.6" fill="none" stroke="#8A6A28" stroke-width="1.4" stroke-dasharray="6 8" class="spin-ccw"/>
+  <line x1="464.2" y1="232.0" x2="486.0" y2="232.0" stroke="#D6AE55" stroke-width="2" stroke-opacity="0.8"/>
+  <line x1="440.9" y1="319.1" x2="459.8" y2="330.0" stroke="#D6AE55" stroke-width="2" stroke-opacity="0.8"/>
+  <line x1="377.1" y1="382.9" x2="388.0" y2="401.8" stroke="#D6AE55" stroke-width="2" stroke-opacity="0.8"/>
+  <line x1="290.0" y1="406.2" x2="290.0" y2="428.0" stroke="#D6AE55" stroke-width="2" stroke-opacity="0.8"/>
+  <line x1="202.9" y1="382.9" x2="192.0" y2="401.8" stroke="#D6AE55" stroke-width="2" stroke-opacity="0.8"/>
+  <line x1="139.1" y1="319.1" x2="120.2" y2="330.0" stroke="#D6AE55" stroke-width="2" stroke-opacity="0.8"/>
+  <line x1="115.8" y1="232.0" x2="94.0" y2="232.0" stroke="#D6AE55" stroke-width="2" stroke-opacity="0.8"/>
+  <line x1="139.1" y1="144.9" x2="120.2" y2="134.0" stroke="#D6AE55" stroke-width="2" stroke-opacity="0.8"/>
+  <line x1="202.9" y1="81.1" x2="192.0" y2="62.2" stroke="#D6AE55" stroke-width="2" stroke-opacity="0.8"/>
+  <line x1="290.0" y1="57.8" x2="290.0" y2="36.0" stroke="#D6AE55" stroke-width="2" stroke-opacity="0.8"/>
+  <line x1="377.1" y1="81.1" x2="388.0" y2="62.2" stroke="#D6AE55" stroke-width="2" stroke-opacity="0.8"/>
+  <line x1="440.9" y1="144.9" x2="459.8" y2="134.0" stroke="#D6AE55" stroke-width="2" stroke-opacity="0.8"/>
+
+      <!-- Crackling Animated Lightning Bolts -->
+      <g class="bolt" filter="url(#glowBlue)">
+        <polyline points="110,0 148,72 126,112 174,178 152,220" fill="none" stroke="#4DA3FF" stroke-width="4"/>
+        <polyline points="110,0 148,72 126,112 174,178 152,220" fill="none" stroke="#EAF4FF" stroke-width="1.6"/>
+        <polyline points="480,0 442,68 468,108 418,176" fill="none" stroke="#4DA3FF" stroke-width="3.5"/>
+        <polyline points="480,0 442,68 468,108 418,176" fill="none" stroke="#EAF4FF" stroke-width="1.4"/>
+      </g>
+      <g class="bolt" style="animation-delay: -1.9s;" filter="url(#glowBlue)">
+        <polyline points="1180,0 1130,84 1160,124 1104,198" fill="none" stroke="#4DA3FF" stroke-width="3"/>
+        <polyline points="1180,0 1130,84 1160,124 1104,198" fill="none" stroke="#EAF4FF" stroke-width="1.2"/>
+      </g>
+
+      <!-- Prominent Thor Artwork + Floating Mjolnir -->
+      <g class="float"><g transform="translate(290,295) scale(1.15)">
+      <!-- Royal Battle Cape -->
+      <path d="M -98 22 L -150 184 L 150 184 L 98 22 Z" fill="#101827" stroke="#D6AE55" stroke-width="2.5"/>
+      <line x1="-94" y1="28" x2="-136" y2="182" stroke="#4DA3FF" stroke-width="2" stroke-opacity="0.7"/>
+      <line x1="94" y1="28" x2="136" y2="182" stroke="#4DA3FF" stroke-width="2" stroke-opacity="0.7"/>
+      <!-- Armored Torso -->
+      <path d="M -104 184 L -94 34 L -52 8 L 52 8 L 94 34 L 104 184 Z" fill="#182236" stroke="#AAB6C5" stroke-width="2.5"/>
+      <!-- Royal Gold Shoulder Pauldrons -->
+      <polygon points="-98,38 -62,10 -42,42 -84,62" fill="#D6AE55" stroke="#080B12" stroke-width="2"/>
+      <polygon points="98,38 62,10 42,42 84,62" fill="#D6AE55" stroke="#080B12" stroke-width="2"/>
+      <!-- Electric Chest Conduits & 6 Glowing Asgardian Disks -->
+      <path d="M -38 48 L 0 74 L 38 48 M -32 92 L 0 74 L 32 92" fill="none" stroke="#4DA3FF" stroke-width="2.4" filter="url(#glowBlue)"/>
+      <g transform="translate(-38,48)"><circle r="14" fill="#101827" stroke="#D6AE55" stroke-width="2.5"/><circle r="7.5" fill="#4DA3FF" class="pulse"/><circle r="3.2" fill="#EAF4FF"/></g><g transform="translate(38,48)"><circle r="14" fill="#101827" stroke="#D6AE55" stroke-width="2.5"/><circle r="7.5" fill="#4DA3FF" class="pulse"/><circle r="3.2" fill="#EAF4FF"/></g><g transform="translate(-32,92)"><circle r="14" fill="#101827" stroke="#D6AE55" stroke-width="2.5"/><circle r="7.5" fill="#4DA3FF" class="pulse"/><circle r="3.2" fill="#EAF4FF"/></g><g transform="translate(32,92)"><circle r="14" fill="#101827" stroke="#D6AE55" stroke-width="2.5"/><circle r="7.5" fill="#4DA3FF" class="pulse"/><circle r="3.2" fill="#EAF4FF"/></g><g transform="translate(-24,134)"><circle r="14" fill="#101827" stroke="#D6AE55" stroke-width="2.5"/><circle r="7.5" fill="#4DA3FF" class="pulse"/><circle r="3.2" fill="#EAF4FF"/></g><g transform="translate(24,134)"><circle r="14" fill="#101827" stroke="#D6AE55" stroke-width="2.5"/><circle r="7.5" fill="#4DA3FF" class="pulse"/><circle r="3.2" fill="#EAF4FF"/></g>
+      <!-- Neck & Armored Warrior Jaw -->
+      <polygon points="-22,16 -18,-14 18,-14 22,16" fill="#101827"/>
+      <polygon points="-34,-56 -30,-96 30,-96 34,-56 26,-16 0,-4 -26,-16" fill="#182236" stroke="#AAB6C5" stroke-width="2.2"/>
+      <polygon points="-30,-46 -20,-44 -16,-24 -25,-18" fill="#101827"/>
+      <polygon points="30,-46 20,-44 16,-24 25,-18" fill="#101827"/>
+      <polygon points="-14,-22 0,-14 14,-22 8,-8 -8,-8" fill="#AAB6C5"/>
+      <!-- Ragnarok Winged Helmet -->
+      <polygon points="-38,-58 -34,-104 0,-118 34,-104 38,-58 24,-66 0,-56 -24,-66" fill="#AAB6C5" stroke="#D6AE55" stroke-width="2.5"/>
+      <polygon points="-36,-70 -76,-126 -54,-96 -68,-94 -34,-56" fill="#D6AE55" stroke="#EAF4FF" stroke-width="1"/>
+      <polygon points="36,-70 76,-126 54,-96 68,-94 34,-56" fill="#D6AE55" stroke="#EAF4FF" stroke-width="1"/>
+      <polygon points="-6,-116 6,-116 4,-58 -4,-58" fill="#D6AE55"/>
+      <!-- Blazing Lightning Eyes -->
+      <polygon points="-22,-52 -8,-48 -12,-42 -24,-45" fill="#4DA3FF" filter="url(#glowBlue)"/>
+      <polygon points="22,-52 8,-48 12,-42 24,-45" fill="#4DA3FF" filter="url(#glowBlue)"/>
+      <circle cx="-15.5" cy="-46.5" r="3.2" fill="#EAF4FF"/>
+      <circle cx="15.5" cy="-46.5" r="3.2" fill="#EAF4FF"/>
+    </g></g>
+      <g class="float" style="animation-delay:-1.6s;"><g transform="translate(106,260) rotate(-22) scale(0.78)">
+      <rect x="-5" y="10" width="10" height="76" rx="3" fill="#8A6A28" stroke="#D6AE55" stroke-width="1.8"/>
+      <polygon points="-9,84 9,84 6,96 -6,96" fill="#D6AE55"/>
+      <polygon points="-42,-24 42,-24 50,-14 50,14 42,22 -42,22 -50,14 -50,-14" fill="#182236" stroke="#4DA3FF" stroke-width="2.4" filter="url(#glowBlue)"/>
+      <line x1="-42" y1="0" x2="42" y2="0" stroke="#4DA3FF" stroke-width="2.5"/>
+      <polygon points="0,-12 11,0 0,12 -11,0" fill="#EAF4FF"/>
+    </g></g>
+
+      <!-- Right Holographic Identity Plaque -->
+      <g transform="translate(540,76)">
+        <polygon points="0,0 690,0 670,328 -20,328" fill="#080B12" fill-opacity="0.84" stroke="#D6AE55" stroke-width="2.5"/>
+        <polygon points="10,10 676,10 658,318 -8,318" fill="none" stroke="#4DA3FF" stroke-opacity="0.35" stroke-width="1.2" stroke-dasharray="8 6"/>
+
+        <!-- Top Classification Pill -->
+        <rect x="28" y="28" width="320" height="30" rx="6" fill="#101827" stroke="#4DA3FF" stroke-width="1.6"/>
+        <circle cx="48" cy="43" r="4.5" fill="#4DA3FF" class="pulse"/>
+        <text x="64" y="48" fill="#EAF4FF" class="mono" font-size="12.5" font-weight="700" letter-spacing="1.8">REALM OF ASGARD  //  THE GOD OF CODE</text>
+
+        <!-- Name & Subtitle -->
+        <text x="28" y="130" fill="#EAF4FF" class="sans" font-size="58" font-weight="900" letter-spacing="2">SHIRISHA VAKITI</text>
+        <text x="30" y="172" fill="#D6AE55" class="mono" font-size="20" font-weight="700" letter-spacing="3.2">AI &amp; ML ENGINEER IN THE MAKING</text>
+
+        <line x1="28" y1="196" x2="620" y2="196" stroke="url(#goldGrad)" stroke-width="2.5"/>
+
+        <!-- Animated Tagline -->
+        <text x="28" y="236" fill="#4DA3FF" class="sans pulse" font-size="22" font-weight="700" letter-spacing="1">Forging Intelligence. Channeling Innovation.</text>
+
+        <!-- Bottom Asgardian Metadata Strip -->
+        <rect x="28" y="262" width="186" height="32" rx="6" fill="#101827" stroke="#8A6A28" stroke-width="1.3"/>
+        <text x="121" y="283" text-anchor="middle" fill="#AAB6C5" class="mono" font-size="12" font-weight="700">AI &amp; ML  •  LLMs</text>
+
+        <rect x="228" y="262" width="196" height="32" rx="6" fill="#101827" stroke="#8A6A28" stroke-width="1.3"/>
+        <text x="326" y="283" text-anchor="middle" fill="#AAB6C5" class="mono" font-size="12" font-weight="700">FULL-STACK SYSTEMS</text>
+
+        <rect x="438" y="262" width="182" height="32" rx="6" fill="#101827" stroke="#4DA3FF" stroke-width="1.3"/>
+        <text x="529" y="283" text-anchor="middle" fill="#EAF4FF" class="mono" font-size="12" font-weight="700">B.TECH 2ND YEAR</text>
+      </g>
+
+      <!-- Floating Storm Energy Particles -->
+      <circle cx="486" cy="400" r="3.5" fill="#4DA3FF"><animate attributeName="cy" values="400;360;400" dur="3.6s" repeatCount="indefinite"/></circle>
+      <circle cx="1180" cy="410" r="3" fill="#D6AE55"><animate attributeName="cy" values="410;374;410" dur="4.2s" repeatCount="indefinite"/></circle>
+      <rect x="0" y="0" width="100" height="480" fill="url(#blueBeam)" class="scan"/>
+      <rect x="2" y="2" width="1276" height="476" rx="16" fill="none" stroke="#D6AE55" stroke-width="3"/>
+    </g>
+</svg>

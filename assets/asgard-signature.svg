@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 150" width="100%" role="img" aria-label="Asgardian Closing Signature">
+  <title>Asgardian Closing Signature</title>
+  <desc>Building intelligent solutions through code, creativity, and innovation.</desc>
+  <defs>
+    <style>
+  .sans { font-family: 'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif; }
+  .mono { font-family: 'Cascadia Code', 'Consolas', ui-monospace, monospace; }
+  @keyframes pulse { 0%, 100% { opacity: .45; } 50% { opacity: 1; } }
+  @keyframes floatY { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-6px); } }
+  @keyframes spinCW { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+  @keyframes spinCCW { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+  @keyframes arcFlow { to { stroke-dashoffset: -120; } }
+  @keyframes flashBolt { 0%, 72%, 100% { opacity: .25; } 75%, 82% { opacity: 1; } 86% { opacity: .4; } 90% { opacity: .95; } }
+  @keyframes scanH { 0% { transform: translateX(-140px); opacity: 0; } 15%, 85% { opacity: .85; } 100% { transform: translateX(1320px); opacity: 0; } }
+  .pulse { animation: pulse 2.8s ease-in-out infinite; }
+  .float { animation: floatY 4.4s ease-in-out infinite; }
+  .spin-cw { transform-box: fill-box; transform-origin: center; animation: spinCW 28s linear infinite; }
+  .spin-ccw { transform-box: fill-box; transform-origin: center; animation: spinCCW 20s linear infinite; }
+  .arc-flow { stroke-dasharray: 12 10; animation: arcFlow 3s linear infinite; }
+  .bolt { animation: flashBolt 3.8s ease-in-out infinite; }
+  .scan { animation: scanH 4.6s ease-in-out infinite; }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+    <linearGradient id="stormBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#080B12"/>
+      <stop offset="55%" stop-color="#0C1220"/>
+      <stop offset="100%" stop-color="#101827"/>
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8A6A28"/>
+      <stop offset="50%" stop-color="#D6AE55"/>
+      <stop offset="100%" stop-color="#8A6A28"/>
+    </linearGradient>
+    <linearGradient id="blueBeam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4DA3FF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#4DA3FF" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#4DA3FF" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="stormGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#4DA3FF" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <filter id="glowBlue" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    
+  </defs>
+  
+    <rect width="1280" height="150" rx="18" fill="url(#stormBg)" stroke="#D6AE55" stroke-width="3"/>
+    <rect width="1280" height="150" rx="18" fill="url(#stormGrid)"/>
+    <g class="bolt" filter="url(#glowBlue)">
+      <polyline points="64,0 84,38 72,56 96,92" fill="none" stroke="#4DA3FF" stroke-width="2.5"/>
+      <polyline points="1216,0 1196,38 1208,56 1184,92" fill="none" stroke="#4DA3FF" stroke-width="2.5"/>
+    </g>
+    <text x="640" y="64" text-anchor="middle" fill="#EAF4FF" class="sans" font-size="24" font-weight="800" letter-spacing="0.8">"Building intelligent solutions through code, creativity, and innovation."</text>
+    <line x1="340" y1="88" x2="940" y2="88" stroke="url(#goldGrad)" stroke-width="2"/>
+    <text x="640" y="118" text-anchor="middle" fill="#4DA3FF" class="mono" font-size="13" font-weight="700" letter-spacing="2.2">SHIRISHA VAKITI  •  FORGED IN ASGARD  •  ALL REALMS CONNECTED</text>
+    
+</svg>
