@@ -19,6 +19,12 @@
   </picture>
 </p>
 
+## 🚀 Everything I Built
+
+<p align="center">
+  <img src="assets/project-map.svg?v=forest-mint" width="100%" alt="05 / Everything I Built — Project Map" />
+</p>
+
 <p align="center">
   <a href="https://github.com/Shirishaaa08?tab=achievements">
     <img src="assets/achievements.svg?v=forest-mint" width="100%" alt="03 / Earned Achievements & Badges" />
@@ -31,11 +37,6 @@
   <img src="assets/activity.svg?v=forest-mint" width="100%" alt="04 / GitHub Activity" />
 </p>
 
-## 🚀 Everything I Built
-
-<p align="center">
-  <img src="assets/project-map.svg?v=forest-mint" width="100%" alt="05 / Everything I Built — Project Map" />
-</p>
 
 ---
 
