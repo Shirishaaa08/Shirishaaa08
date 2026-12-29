@@ -58,10 +58,10 @@
   <text x="44" y="138" fill="#A7C4BA" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="15.5" font-weight="500">AI/ML Explorer  ·  Developer  ·  Lifelong Learner</text>
 
   <!-- Terminal Prompt Bar -->
-  <rect x="42" y="158" width="514" height="34" rx="8" fill="#18302A" stroke="#2A4A40" stroke-width="1"/>
+  <rect x="42" y="158" width="454" height="34" rx="8" fill="#18302A" stroke="#2A4A40" stroke-width="1"/>
   <text x="56" y="180" fill="#5EEAD4" font-family="'Consolas', 'Courier New', monospace" font-size="13" font-weight="bold">&gt;</text>
-  <text x="72" y="180" fill="#ECFDF5" font-family="'Consolas', 'Courier New', monospace" font-size="13">building ideas into intelligent systems &amp; creative software</text>
-  <rect x="532" y="168" width="8" height="14" rx="1.5" fill="#5EEAD4">
+  <text x="72" y="180" fill="#ECFDF5" font-family="'Consolas', 'Courier New', monospace" font-size="13">turning curiosity into ML models &amp; real-world tools</text>
+  <rect x="472" y="168" width="8" height="14" rx="1.5" fill="#5EEAD4">
     <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
   </rect>
 </svg>

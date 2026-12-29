@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/header.svg?v=forest-mint" width="100%" alt="Shirisha Vakiti — AI/ML Explorer | Developer | Lifelong Learner" />
+  <img src="assets/header.svg?v=forest-mint-2" width="100%" alt="Shirisha Vakiti — AI/ML Explorer | Developer | Lifelong Learner" />
 </p>
 
 <p align="center">
