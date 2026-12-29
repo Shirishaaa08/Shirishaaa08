@@ -15,17 +15,17 @@
 </p>
 
 <p align="center">
-  <img src="assets/project-map.svg?v=forest-mint-3" width="100%" alt="03 / Everything I Built — Project Map" />
+  <img src="assets/project-map-03.svg" width="100%" alt="03 / Everything I Built — Project Map" />
 </p>
 
 <p align="center">
   <a href="https://github.com/Shirishaaa08?tab=achievements">
-    <img src="assets/achievements.svg?v=forest-mint-2" width="100%" alt="04 / Earned Achievements & Badges" />
+    <img src="assets/achievements-04.svg" width="100%" alt="04 / Earned Achievements & Badges" />
   </a>
 </p>
 
 <p align="center">
-  <img src="assets/activity.svg?v=forest-mint-2" width="100%" alt="05 / GitHub Activity" />
+  <img src="assets/activity-05.svg" width="100%" alt="05 / GitHub Activity" />
 </p>
 
 
