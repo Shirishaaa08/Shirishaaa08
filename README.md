@@ -25,7 +25,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/activity-05-v2.svg" width="100%" alt="05 / GitHub Activity" />
+  <img src="assets/activity-05-v3.svg" width="100%" alt="05 / GitHub Activity" />
 </p>
 
 
