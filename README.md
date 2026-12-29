@@ -14,8 +14,6 @@
   <img src="assets/tech-stack.svg?v=forest-mint" width="100%" alt="02 / Technology Stack" />
 </p>
 
-## 🚀 Everything I Built
-
 <p align="center">
   <img src="assets/project-map.svg?v=forest-mint-2" width="100%" alt="05 / Everything I Built — Project Map" />
 </p>
@@ -25,8 +23,6 @@
     <img src="assets/achievements.svg?v=forest-mint" width="100%" alt="03 / Earned Achievements & Badges" />
   </a>
 </p>
-
-## 📊 GitHub Activity
 
 <p align="center">
   <img src="assets/activity.svg?v=forest-mint" width="100%" alt="04 / GitHub Activity" />
