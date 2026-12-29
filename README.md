@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Shirishaaa08"><img src="https://img.shields.io/badge/GitHub-FF7A90?style=for-the-badge&labelColor=2A2136&logo=github&logoColor=F5EFF7" alt="GitHub" /></a> <a href="https://www.linkedin.com/in/shirisha-vakiti-74876844a/"><img src="https://img.shields.io/badge/LinkedIn-FF7A90?style=for-the-badge&labelColor=2A2136&logo=linkedin&logoColor=F5EFF7" alt="LinkedIn" /></a> <a href="mailto:shirishavakiti666@gmail.com"><img src="https://img.shields.io/badge/Email-FFB3BF?style=for-the-badge&labelColor=2A2136&logo=gmail&logoColor=F5EFF7" alt="Email" /></a>
+  <a href="https://github.com/Shirishaaa08"><img src="https://img.shields.io/badge/GitHub-5EEAD4?style=for-the-badge&labelColor=18302A&logo=github&logoColor=ECFDF5" alt="GitHub" /></a> <a href="https://www.linkedin.com/in/shirisha-vakiti-74876844a/"><img src="https://img.shields.io/badge/LinkedIn-5EEAD4?style=for-the-badge&labelColor=18302A&logo=linkedin&logoColor=ECFDF5" alt="LinkedIn" /></a> <a href="mailto:shirishavakiti666@gmail.com"><img src="https://img.shields.io/badge/Email-99F6E4?style=for-the-badge&labelColor=18302A&logo=gmail&logoColor=ECFDF5" alt="Email" /></a>
 </p>
 
 <p align="center">

@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" width="900" height="420" role="img" aria-label="01 Builder Credentials Card — Shirisha Vakiti">
   <!-- Outer Frame -->
-  <rect width="900" height="420" rx="16" fill="#1A1423"/>
-  <rect x="0.75" y="0.75" width="898.5" height="418.5" rx="15.5" fill="none" stroke="#43354F" stroke-width="1.5"/>
+  <rect width="900" height="420" rx="16" fill="#0F1F1A"/>
+  <rect x="0.75" y="0.75" width="898.5" height="418.5" rx="15.5" fill="none" stroke="#2A4A40" stroke-width="1.5"/>
 
   <!-- Section Top Bar -->
-  <text x="28" y="34" fill="#FF7A90" font-family="'Consolas', monospace" font-size="12" font-weight="bold" letter-spacing="1.4">01 / BUILDER CREDENTIALS</text>
-  <text x="872" y="34" text-anchor="end" fill="#B8AFC2" font-family="'Consolas', monospace" font-size="11" letter-spacing="1.5">IDEAS INTO INTELLIGENT SYSTEMS.</text>
-  <line x1="28" y1="48" x2="872" y2="48" stroke="#43354F" stroke-width="1"/>
+  <text x="28" y="34" fill="#5EEAD4" font-family="'Consolas', monospace" font-size="12" font-weight="bold" letter-spacing="1.4">01 / BUILDER CREDENTIALS</text>
+  <text x="872" y="34" text-anchor="end" fill="#A7C4BA" font-family="'Consolas', monospace" font-size="11" letter-spacing="1.5">IDEAS INTO INTELLIGENT SYSTEMS.</text>
+  <line x1="28" y1="48" x2="872" y2="48" stroke="#2A4A40" stroke-width="1"/>
 
   <!-- Pin Anchor at top of Lanyard -->
-  <circle cx="158" cy="52" r="4" fill="#FF7A90" stroke="#1A1423" stroke-width="1.5"/>
+  <circle cx="158" cy="52" r="4" fill="#5EEAD4" stroke="#0F1F1A" stroke-width="1.5"/>
 
   <!-- LEFT PANEL: Swinging Lanyard Ribbon + Developer ID Card -->
   <g>
@@ -24,48 +24,48 @@
       repeatCount="indefinite"/>
 
     <!-- Woven Lanyard Ribbon Strap -->
-    <rect x="145" y="52" width="26" height="46" rx="3" fill="#2A2136" stroke="#FF7A90" stroke-opacity="0.6" stroke-width="1"/>
-    <line x1="149" y1="54" x2="149" y2="96" stroke="#FFB3BF" stroke-opacity="0.4" stroke-width="1" stroke-dasharray="2 2"/>
-    <line x1="167" y1="54" x2="167" y2="96" stroke="#FF7A90" stroke-opacity="0.4" stroke-width="1" stroke-dasharray="2 2"/>
-    <text x="158" y="79" text-anchor="middle" fill="#FFB3BF" font-family="'Consolas', monospace" font-size="8.5" font-weight="bold" letter-spacing="0.8">AIML</text>
+    <rect x="145" y="52" width="26" height="46" rx="3" fill="#18302A" stroke="#5EEAD4" stroke-opacity="0.6" stroke-width="1"/>
+    <line x1="149" y1="54" x2="149" y2="96" stroke="#99F6E4" stroke-opacity="0.4" stroke-width="1" stroke-dasharray="2 2"/>
+    <line x1="167" y1="54" x2="167" y2="96" stroke="#5EEAD4" stroke-opacity="0.4" stroke-width="1" stroke-dasharray="2 2"/>
+    <text x="158" y="79" text-anchor="middle" fill="#99F6E4" font-family="'Consolas', monospace" font-size="8.5" font-weight="bold" letter-spacing="0.8">AIML</text>
 
     <!-- Metallic Swivel Clip / Clasp -->
-    <rect x="151" y="92" width="14" height="10" rx="2.5" fill="#43354F"/>
-    <rect x="155" y="98" width="6" height="14" rx="2" fill="#B8AFC2" stroke="#1A1423" stroke-width="1"/>
+    <rect x="151" y="92" width="14" height="10" rx="2.5" fill="#2A4A40"/>
+    <rect x="155" y="98" width="6" height="14" rx="2" fill="#A7C4BA" stroke="#0F1F1A" stroke-width="1"/>
 
     <!-- Physical ID Badge Card -->
     <g transform="translate(33, 106)">
-      <rect width="250" height="290" rx="14" fill="#2A2136" stroke="#43354F" stroke-width="1.3"/>
+      <rect width="250" height="290" rx="14" fill="#18302A" stroke="#2A4A40" stroke-width="1.3"/>
       <!-- Top Accent Strip & Lanyard Punch Slot -->
-      <rect x="0" y="0" width="250" height="8" rx="4" fill="#FF7A90"/>
-      <rect x="101" y="14" width="48" height="7" rx="3.5" fill="#1A1423" stroke="#43354F" stroke-width="1"/>
+      <rect x="0" y="0" width="250" height="8" rx="4" fill="#5EEAD4"/>
+      <rect x="101" y="14" width="48" height="7" rx="3.5" fill="#0F1F1A" stroke="#2A4A40" stroke-width="1"/>
 
       <!-- Monogram Avatar -->
-      <circle cx="125" cy="64" r="30" fill="#FF7A90"/>
-      <circle cx="125" cy="64" r="34" fill="none" stroke="#FFB3BF" stroke-opacity="0.6" stroke-width="1.5" stroke-dasharray="4 4"/>
-      <text x="125" y="72" text-anchor="middle" fill="#1A1423" font-family="'Segoe UI', sans-serif" font-size="22" font-weight="800">SV</text>
+      <circle cx="125" cy="64" r="30" fill="#5EEAD4"/>
+      <circle cx="125" cy="64" r="34" fill="none" stroke="#99F6E4" stroke-opacity="0.6" stroke-width="1.5" stroke-dasharray="4 4"/>
+      <text x="125" y="72" text-anchor="middle" fill="#0F1F1A" font-family="'Segoe UI', sans-serif" font-size="22" font-weight="800">SV</text>
 
       <!-- Name & Handle -->
-      <text x="125" y="116" text-anchor="middle" fill="#F5EFF7" font-family="'Segoe UI', sans-serif" font-size="17.5" font-weight="700">Shirisha Vakiti</text>
-      <text x="125" y="134" text-anchor="middle" fill="#FFB3BF" font-family="'Consolas', monospace" font-size="11.5">@Shirishaaa08</text>
+      <text x="125" y="116" text-anchor="middle" fill="#ECFDF5" font-family="'Segoe UI', sans-serif" font-size="17.5" font-weight="700">Shirisha Vakiti</text>
+      <text x="125" y="134" text-anchor="middle" fill="#99F6E4" font-family="'Consolas', monospace" font-size="11.5">@Shirishaaa08</text>
 
       <!-- Role Pill -->
-      <rect x="40" y="145" width="170" height="21" rx="10.5" fill="#FF7A90"/>
-      <text x="125" y="159" text-anchor="middle" fill="#1A1423" font-family="'Consolas', monospace" font-size="10" font-weight="bold">AI / ML · CREATIVE DEV</text>
+      <rect x="40" y="145" width="170" height="21" rx="10.5" fill="#5EEAD4"/>
+      <text x="125" y="159" text-anchor="middle" fill="#0F1F1A" font-family="'Consolas', monospace" font-size="10" font-weight="bold">AI / ML · CREATIVE DEV</text>
 
       <!-- Metadata Lines -->
-      <line x1="18" y1="178" x2="232" y2="178" stroke="#43354F" stroke-width="1"/>
-      <text x="20" y="197" fill="#B8AFC2" font-family="'Consolas', monospace" font-size="9.5">FOCUS</text>
-      <text x="230" y="197" text-anchor="end" fill="#F5EFF7" font-family="'Segoe UI', sans-serif" font-size="10.5" font-weight="600">AI / ML &amp; GenAI</text>
+      <line x1="18" y1="178" x2="232" y2="178" stroke="#2A4A40" stroke-width="1"/>
+      <text x="20" y="197" fill="#A7C4BA" font-family="'Consolas', monospace" font-size="9.5">FOCUS</text>
+      <text x="230" y="197" text-anchor="end" fill="#ECFDF5" font-family="'Segoe UI', sans-serif" font-size="10.5" font-weight="600">AI / ML &amp; GenAI</text>
 
-      <text x="20" y="216" fill="#B8AFC2" font-family="'Consolas', monospace" font-size="9.5">STACK</text>
-      <text x="230" y="216" text-anchor="end" fill="#F5EFF7" font-family="'Segoe UI', sans-serif" font-size="10.5" font-weight="600">Python · JS · React · PHP</text>
+      <text x="20" y="216" fill="#A7C4BA" font-family="'Consolas', monospace" font-size="9.5">STACK</text>
+      <text x="230" y="216" text-anchor="end" fill="#ECFDF5" font-family="'Segoe UI', sans-serif" font-size="10.5" font-weight="600">Python · JS · React · PHP</text>
 
-      <text x="20" y="235" fill="#B8AFC2" font-family="'Consolas', monospace" font-size="9.5">STATUS</text>
-      <text x="230" y="235" text-anchor="end" fill="#FF7A90" font-family="'Consolas', monospace" font-size="10" font-weight="bold">● ACTIVE BUILDER</text>
+      <text x="20" y="235" fill="#A7C4BA" font-family="'Consolas', monospace" font-size="9.5">STATUS</text>
+      <text x="230" y="235" text-anchor="end" fill="#5EEAD4" font-family="'Consolas', monospace" font-size="10" font-weight="bold">● ACTIVE BUILDER</text>
 
       <!-- Barcode -->
-      <g transform="translate(34, 248)" fill="#B8AFC2" opacity="0.75">
+      <g transform="translate(34, 248)" fill="#A7C4BA" opacity="0.75">
         <rect x="0" y="0" width="2" height="17"/>
         <rect x="5" y="0" width="4" height="17"/>
         <rect x="12" y="0" width="1.5" height="17"/>
@@ -95,49 +95,49 @@
         <rect x="167" y="0" width="4" height="17"/>
         <rect x="175" y="0" width="2.5" height="17"/>
       </g>
-      <text x="125" y="281" text-anchor="middle" fill="#B8AFC2" font-family="'Consolas', monospace" font-size="8.5" letter-spacing="1.4">DEV-ID // SHIRISHA-08</text>
+      <text x="125" y="281" text-anchor="middle" fill="#A7C4BA" font-family="'Consolas', monospace" font-size="8.5" letter-spacing="1.4">DEV-ID // SHIRISHA-08</text>
     </g>
   </g>
 
   <!-- RIGHT PANEL: KPI Tiles + Focus Areas + Path Strip -->
   <g transform="translate(306, 68)">
     <!-- 3 KPI Cards -->
-    <rect x="0" y="0" width="178" height="74" rx="12" fill="#2A2136" stroke="#43354F"/>
-    <text x="16" y="35" fill="#FF7A90" font-family="'Segoe UI', sans-serif" font-size="24" font-weight="800">5</text>
-    <text x="16" y="55" fill="#B8AFC2" font-family="'Consolas', monospace" font-size="10" letter-spacing="0.8">PUBLIC REPOS</text>
+    <rect x="0" y="0" width="178" height="74" rx="12" fill="#18302A" stroke="#2A4A40"/>
+    <text x="16" y="35" fill="#5EEAD4" font-family="'Segoe UI', sans-serif" font-size="24" font-weight="800">5</text>
+    <text x="16" y="55" fill="#A7C4BA" font-family="'Consolas', monospace" font-size="10" letter-spacing="0.8">PUBLIC REPOS</text>
 
-    <rect x="194" y="0" width="178" height="74" rx="12" fill="#2A2136" stroke="#43354F"/>
-    <text x="210" y="35" fill="#FFB3BF" font-family="'Segoe UI', sans-serif" font-size="22" font-weight="800">AI + WEB</text>
-    <text x="210" y="55" fill="#B8AFC2" font-family="'Consolas', monospace" font-size="10" letter-spacing="0.8">CORE FOCUS</text>
+    <rect x="194" y="0" width="178" height="74" rx="12" fill="#18302A" stroke="#2A4A40"/>
+    <text x="210" y="35" fill="#99F6E4" font-family="'Segoe UI', sans-serif" font-size="22" font-weight="800">AI + WEB</text>
+    <text x="210" y="55" fill="#A7C4BA" font-family="'Consolas', monospace" font-size="10" letter-spacing="0.8">CORE FOCUS</text>
 
-    <rect x="388" y="0" width="178" height="74" rx="12" fill="#2A2136" stroke="#43354F"/>
-    <text x="404" y="35" fill="#FF7A90" font-family="'Segoe UI', sans-serif" font-size="24" font-weight="800">3x</text>
-    <text x="404" y="55" fill="#B8AFC2" font-family="'Consolas', monospace" font-size="10" letter-spacing="0.8">EARNED BADGES</text>
+    <rect x="388" y="0" width="178" height="74" rx="12" fill="#18302A" stroke="#2A4A40"/>
+    <text x="404" y="35" fill="#5EEAD4" font-family="'Segoe UI', sans-serif" font-size="24" font-weight="800">3x</text>
+    <text x="404" y="55" fill="#A7C4BA" font-family="'Consolas', monospace" font-size="10" letter-spacing="0.8">EARNED BADGES</text>
 
     <!-- Focus Area Row 01 -->
-    <rect x="0" y="90" width="566" height="56" rx="10" fill="#2A2136" stroke="#43354F"/>
-    <rect x="14" y="105" width="32" height="26" rx="6" fill="#FF7A90"/>
-    <text x="30" y="122" text-anchor="middle" fill="#1A1423" font-family="'Consolas', monospace" font-size="11.5" font-weight="bold">01</text>
-    <text x="58" y="115" fill="#F5EFF7" font-family="'Segoe UI', sans-serif" font-size="13.5" font-weight="700">Generative AI &amp; Language Models</text>
-    <text x="58" y="133" fill="#B8AFC2" font-family="'Segoe UI', sans-serif" font-size="11.5">Small language-model experimentation, neural architectures &amp; LLM workflows</text>
+    <rect x="0" y="90" width="566" height="56" rx="10" fill="#18302A" stroke="#2A4A40"/>
+    <rect x="14" y="105" width="32" height="26" rx="6" fill="#5EEAD4"/>
+    <text x="30" y="122" text-anchor="middle" fill="#0F1F1A" font-family="'Consolas', monospace" font-size="11.5" font-weight="bold">01</text>
+    <text x="58" y="115" fill="#ECFDF5" font-family="'Segoe UI', sans-serif" font-size="13.5" font-weight="700">Generative AI &amp; Language Models</text>
+    <text x="58" y="133" fill="#A7C4BA" font-family="'Segoe UI', sans-serif" font-size="11.5">Small language-model experimentation, neural architectures &amp; LLM workflows</text>
 
     <!-- Focus Area Row 02 -->
-    <rect x="0" y="156" width="566" height="56" rx="10" fill="#2A2136" stroke="#43354F"/>
-    <rect x="14" y="171" width="32" height="26" rx="6" fill="#FFB3BF"/>
-    <text x="30" y="188" text-anchor="middle" fill="#1A1423" font-family="'Consolas', monospace" font-size="11.5" font-weight="bold">02</text>
-    <text x="58" y="181" fill="#F5EFF7" font-family="'Segoe UI', sans-serif" font-size="13.5" font-weight="700">Intelligent Interaction Systems</text>
-    <text x="58" y="199" fill="#B8AFC2" font-family="'Segoe UI', sans-serif" font-size="11.5">Gesture and voice-based interfaces &amp; human-computer interaction</text>
+    <rect x="0" y="156" width="566" height="56" rx="10" fill="#18302A" stroke="#2A4A40"/>
+    <rect x="14" y="171" width="32" height="26" rx="6" fill="#99F6E4"/>
+    <text x="30" y="188" text-anchor="middle" fill="#0F1F1A" font-family="'Consolas', monospace" font-size="11.5" font-weight="bold">02</text>
+    <text x="58" y="181" fill="#ECFDF5" font-family="'Segoe UI', sans-serif" font-size="13.5" font-weight="700">Intelligent Interaction Systems</text>
+    <text x="58" y="199" fill="#A7C4BA" font-family="'Segoe UI', sans-serif" font-size="11.5">Gesture and voice-based interfaces &amp; human-computer interaction</text>
 
     <!-- Focus Area Row 03 -->
-    <rect x="0" y="222" width="566" height="56" rx="10" fill="#2A2136" stroke="#43354F"/>
-    <rect x="14" y="237" width="32" height="26" rx="6" fill="#FF7A90"/>
-    <text x="30" y="254" text-anchor="middle" fill="#1A1423" font-family="'Consolas', monospace" font-size="11.5" font-weight="bold">03</text>
-    <text x="58" y="247" fill="#F5EFF7" font-family="'Segoe UI', sans-serif" font-size="13.5" font-weight="700">Predictive &amp; Creative Software</text>
-    <text x="58" y="265" fill="#B8AFC2" font-family="'Segoe UI', sans-serif" font-size="11.5">Queue prediction, smart logistics platforms &amp; interactive game development</text>
+    <rect x="0" y="222" width="566" height="56" rx="10" fill="#18302A" stroke="#2A4A40"/>
+    <rect x="14" y="237" width="32" height="26" rx="6" fill="#5EEAD4"/>
+    <text x="30" y="254" text-anchor="middle" fill="#0F1F1A" font-family="'Consolas', monospace" font-size="11.5" font-weight="bold">03</text>
+    <text x="58" y="247" fill="#ECFDF5" font-family="'Segoe UI', sans-serif" font-size="13.5" font-weight="700">Predictive &amp; Creative Software</text>
+    <text x="58" y="265" fill="#A7C4BA" font-family="'Segoe UI', sans-serif" font-size="11.5">Queue prediction, smart logistics platforms &amp; interactive game development</text>
 
     <!-- Bottom Strip -->
-    <rect x="0" y="290" width="566" height="36" rx="8" fill="#2A2136" stroke="#43354F"/>
-    <text x="14" y="312" fill="#FF7A90" font-family="'Consolas', monospace" font-size="10.5" font-weight="bold">PATH:</text>
-    <text x="56" y="312" fill="#F5EFF7" font-family="'Segoe UI', sans-serif" font-size="11.5">AI / ML Explorer  →  Creative Software Developer  →  Lifelong Learner</text>
+    <rect x="0" y="290" width="566" height="36" rx="8" fill="#18302A" stroke="#2A4A40"/>
+    <text x="14" y="312" fill="#5EEAD4" font-family="'Consolas', monospace" font-size="10.5" font-weight="bold">PATH:</text>
+    <text x="56" y="312" fill="#ECFDF5" font-family="'Segoe UI', sans-serif" font-size="11.5">AI / ML Explorer  →  Creative Software Developer  →  Lifelong Learner</text>
   </g>
 </svg>
