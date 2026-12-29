@@ -10,13 +10,8 @@
   <img src="assets/developer-id.svg?v=forest-mint" width="100%" alt="01 / Builder Credentials" />
 </p>
 
-## 🛠️ Technology Stack
-
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python,java,js,php,html,css,react,git,github,vscode&theme=light" />
-    <img src="https://skillicons.dev/icons?i=python,java,js,php,html,css,react,git,github,vscode&theme=dark" alt="Technology icons" />
-  </picture>
+  <img src="assets/tech-stack.svg?v=forest-mint" width="100%" alt="02 / Technology Stack" />
 </p>
 
 ## 🚀 Everything I Built
