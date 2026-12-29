@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" width="900" height="360" role="img" aria-label="05 Everything I Built Project Map — Shirisha Vakiti">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" width="900" height="360" role="img" aria-label="05 Everything I Built Animated Project Map — Shirisha Vakiti">
   <defs>
     <radialGradient id="mapGlow" cx="50%" cy="48%" r="36%">
-      <stop offset="0%" stop-color="#5EEAD4" stop-opacity="0.14"/>
+      <stop offset="0%" stop-color="#5EEAD4" stop-opacity="0.16"/>
       <stop offset="100%" stop-color="#0F1F1A" stop-opacity="0"/>
     </radialGradient>
   </defs>
@@ -16,8 +16,8 @@
   <text x="872" y="34" text-anchor="end" fill="#A7C4BA" font-family="'Consolas', monospace" font-size="11" letter-spacing="1.2">PROJECT MAP · 5 REPOSITORIES</text>
   <line x1="28" y1="48" x2="872" y2="48" stroke="#2A4A40" stroke-width="1"/>
 
-  <!-- Connection Lines -->
-  <g stroke="#2A4A40" stroke-width="2" fill="none">
+  <!-- Base Track Lines (Subtle Guide) -->
+  <g stroke="#24443A" stroke-width="2" fill="none" stroke-dasharray="4 4">
     <path d="M450 180 C340 125 260 115 170 115"/>
     <path d="M450 180 C560 125 640 115 730 115"/>
     <path d="M450 180 C340 230 260 242 170 242"/>
@@ -25,14 +25,37 @@
     <path d="M450 180 L450 262"/>
   </g>
 
+  <!-- Animated Growing Branches -->
+  <g fill="none" stroke-width="2.5" stroke-linecap="round">
+    <path id="b1" d="M450 180 C340 125 260 115 170 115" stroke="#5EEAD4" stroke-dasharray="360" stroke-dashoffset="360">
+      <animate attributeName="stroke-dashoffset" values="360;0;0;360" keyTimes="0;0.18;0.90;1" dur="7s" repeatCount="indefinite"/>
+    </path>
+    <path id="b2" d="M450 180 C560 125 640 115 730 115" stroke="#3FAF98" stroke-dasharray="360" stroke-dashoffset="360">
+      <animate attributeName="stroke-dashoffset" values="360;360;0;0;360" keyTimes="0;0.05;0.23;0.90;1" dur="7s" repeatCount="indefinite"/>
+    </path>
+    <path id="b3" d="M450 180 C340 230 260 242 170 242" stroke="#5EEAD4" stroke-dasharray="360" stroke-dashoffset="360">
+      <animate attributeName="stroke-dashoffset" values="360;360;0;0;360" keyTimes="0;0.10;0.28;0.90;1" dur="7s" repeatCount="indefinite"/>
+    </path>
+    <path id="b4" d="M450 180 C560 230 640 242 730 242" stroke="#99F6E4" stroke-dasharray="360" stroke-dashoffset="360">
+      <animate attributeName="stroke-dashoffset" values="360;360;0;0;360" keyTimes="0;0.15;0.33;0.90;1" dur="7s" repeatCount="indefinite"/>
+    </path>
+    <path id="b5" d="M450 180 L450 262" stroke="#2F6F60" stroke-dasharray="120" stroke-dashoffset="120">
+      <animate attributeName="stroke-dashoffset" values="120;120;0;0;120" keyTimes="0;0.20;0.36;0.90;1" dur="7s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
   <!-- Center Hub Node -->
+  <circle cx="450" cy="180" r="40" fill="none" stroke="#99F6E4" stroke-opacity="0.55" stroke-width="1.5" stroke-dasharray="4 4">
+    <animate attributeName="r" values="38;44;38" dur="2.8s" repeatCount="indefinite"/>
+    <animate attributeName="stroke-opacity" values="0.65;0.25;0.65" dur="2.8s" repeatCount="indefinite"/>
+  </circle>
   <circle cx="450" cy="180" r="34" fill="#5EEAD4"/>
-  <circle cx="450" cy="180" r="40" fill="none" stroke="#99F6E4" stroke-opacity="0.55" stroke-width="1.5" stroke-dasharray="4 4"/>
   <text x="450" y="177" text-anchor="middle" fill="#0F1F1A" font-family="'Segoe UI', sans-serif" font-size="18" font-weight="800">SV</text>
   <text x="450" y="193" text-anchor="middle" fill="#0F1F1A" font-family="'Consolas', monospace" font-size="9" font-weight="bold">CORE</text>
 
   <!-- Project Node 01: Aurevix -->
-  <g transform="translate(38, 78)">
+  <g transform="translate(38, 78)" opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.14;0.22;0.90;1" dur="7s" repeatCount="indefinite"/>
     <rect width="232" height="70" rx="12" fill="#18302A" stroke="#2A4A40" stroke-width="1.2"/>
     <rect x="14" y="14" width="26" height="20" rx="5" fill="#5EEAD4"/>
     <text x="27" y="28" text-anchor="middle" fill="#0F1F1A" font-family="'Consolas', monospace" font-size="10" font-weight="bold">01</text>
@@ -42,7 +65,8 @@
   </g>
 
   <!-- Project Node 02: minigpt-tinystories -->
-  <g transform="translate(630, 78)">
+  <g transform="translate(630, 78)" opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.19;0.27;0.90;1" dur="7s" repeatCount="indefinite"/>
     <rect width="232" height="70" rx="12" fill="#18302A" stroke="#2A4A40" stroke-width="1.2"/>
     <rect x="14" y="14" width="26" height="20" rx="5" fill="#99F6E4"/>
     <text x="27" y="28" text-anchor="middle" fill="#0F1F1A" font-family="'Consolas', monospace" font-size="10" font-weight="bold">02</text>
@@ -52,7 +76,8 @@
   </g>
 
   <!-- Project Node 03: QueuePredictionSyste -->
-  <g transform="translate(38, 208)">
+  <g transform="translate(38, 208)" opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.24;0.32;0.90;1" dur="7s" repeatCount="indefinite"/>
     <rect width="232" height="70" rx="12" fill="#18302A" stroke="#2A4A40" stroke-width="1.2"/>
     <rect x="14" y="14" width="26" height="20" rx="5" fill="#5EEAD4"/>
     <text x="27" y="28" text-anchor="middle" fill="#0F1F1A" font-family="'Consolas', monospace" font-size="10" font-weight="bold">03</text>
@@ -62,7 +87,8 @@
   </g>
 
   <!-- Project Node 04: smart_logistics -->
-  <g transform="translate(630, 208)">
+  <g transform="translate(630, 208)" opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.29;0.37;0.90;1" dur="7s" repeatCount="indefinite"/>
     <rect width="232" height="70" rx="12" fill="#18302A" stroke="#2A4A40" stroke-width="1.2"/>
     <rect x="14" y="14" width="26" height="20" rx="5" fill="#99F6E4"/>
     <text x="27" y="28" text-anchor="middle" fill="#0F1F1A" font-family="'Consolas', monospace" font-size="10" font-weight="bold">04</text>
@@ -72,7 +98,8 @@
   </g>
 
   <!-- Project Node 05: DriftArena -->
-  <g transform="translate(334, 240)">
+  <g transform="translate(334, 240)" opacity="0">
+    <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.33;0.41;0.90;1" dur="7s" repeatCount="indefinite"/>
     <rect width="232" height="58" rx="12" fill="#18302A" stroke="#2A4A40" stroke-width="1.2"/>
     <rect x="14" y="12" width="26" height="20" rx="5" fill="#5EEAD4"/>
     <text x="27" y="26" text-anchor="middle" fill="#0F1F1A" font-family="'Consolas', monospace" font-size="10" font-weight="bold">05</text>

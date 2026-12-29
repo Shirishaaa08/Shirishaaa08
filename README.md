@@ -17,7 +17,7 @@
 ## 🚀 Everything I Built
 
 <p align="center">
-  <img src="assets/project-map.svg?v=forest-mint" width="100%" alt="05 / Everything I Built — Project Map" />
+  <img src="assets/project-map.svg?v=forest-mint-2" width="100%" alt="05 / Everything I Built — Project Map" />
 </p>
 
 <p align="center">
