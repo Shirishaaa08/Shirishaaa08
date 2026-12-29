@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 185" width="900" height="185" role="img" aria-label="Earned GitHub Achievements and Badges — Shirisha Vakiti">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070B14"/>
+      <stop offset="100%" stop-color="#0B1222"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer Frame -->
+  <rect width="900" height="185" rx="16" fill="url(#bg)"/>
+  <rect x="0.75" y="0.75" width="898.5" height="183.5" rx="15.5" fill="none" stroke="#1E293B" stroke-width="1.5"/>
+
+  <!-- Top Bar -->
+  <text x="28" y="34" fill="#38BDF8" font-family="'Consolas', monospace" font-size="12" font-weight="bold" letter-spacing="1.4">03 / EARNED ACHIEVEMENTS &amp; BADGES</text>
+  <text x="872" y="34" text-anchor="end" fill="#10B981" font-family="'Consolas', monospace" font-size="11" font-weight="bold" letter-spacing="1.2">3 BADGES UNLOCKED</text>
+  <line x1="28" y1="48" x2="872" y2="48" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Badge 1: Pull Shark -->
+  <g transform="translate(28, 66)">
+    <rect width="268" height="96" rx="12" fill="#0D1527" stroke="#1E293B" stroke-width="1.2"/>
+    <circle cx="44" cy="48" r="24" fill="#083344" stroke="#06B6D4" stroke-width="1.5"/>
+    <text x="44" y="55" text-anchor="middle" font-size="22">🦈</text>
+    <text x="82" y="42" fill="#F8FAFC" font-family="'Segoe UI', sans-serif" font-size="15" font-weight="700">Pull Shark</text>
+    <text x="82" y="61" fill="#94A3B8" font-family="'Segoe UI', sans-serif" font-size="11.5">Merged pull requests</text>
+    <rect x="82" y="70" width="76" height="16" rx="8" fill="#083344"/>
+    <text x="120" y="81" text-anchor="middle" fill="#67E8F9" font-family="'Consolas', monospace" font-size="9" font-weight="bold">UNLOCKED</text>
+  </g>
+
+  <!-- Badge 2: YOLO -->
+  <g transform="translate(316, 66)">
+    <rect width="268" height="96" rx="12" fill="#0D1527" stroke="#1E293B" stroke-width="1.2"/>
+    <circle cx="44" cy="48" r="24" fill="#2E1065" stroke="#8B5CF6" stroke-width="1.5"/>
+    <text x="44" y="55" text-anchor="middle" font-size="22">🚀</text>
+    <text x="82" y="42" fill="#F8FAFC" font-family="'Segoe UI', sans-serif" font-size="15" font-weight="700">YOLO</text>
+    <text x="82" y="61" fill="#94A3B8" font-family="'Segoe UI', sans-serif" font-size="11.5">Merged PR without review</text>
+    <rect x="82" y="70" width="76" height="16" rx="8" fill="#2E1065"/>
+    <text x="120" y="81" text-anchor="middle" fill="#C4B5FD" font-family="'Consolas', monospace" font-size="9" font-weight="bold">UNLOCKED</text>
+  </g>
+
+  <!-- Badge 3: Quickdraw -->
+  <g transform="translate(604, 66)">
+    <rect width="268" height="96" rx="12" fill="#0D1527" stroke="#1E293B" stroke-width="1.2"/>
+    <circle cx="44" cy="48" r="24" fill="#064E3B" stroke="#10B981" stroke-width="1.5"/>
+    <text x="44" y="55" text-anchor="middle" font-size="22">⚡</text>
+    <text x="82" y="42" fill="#F8FAFC" font-family="'Segoe UI', sans-serif" font-size="15" font-weight="700">Quickdraw</text>
+    <text x="82" y="61" fill="#94A3B8" font-family="'Segoe UI', sans-serif" font-size="11.5">Fast issue / PR closure</text>
+    <rect x="82" y="70" width="76" height="16" rx="8" fill="#064E3B"/>
+    <text x="120" y="81" text-anchor="middle" fill="#34D399" font-family="'Consolas', monospace" font-size="9" font-weight="bold">UNLOCKED</text>
+  </g>
+</svg>
