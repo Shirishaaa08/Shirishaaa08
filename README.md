@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/neural-core.svg" width="100%" alt="The Neural Core — Shirisha Vakiti" />
+  <img src="assets/header.svg" width="100%" alt="Shirisha Vakiti — AI/ML Explorer | Developer | Lifelong Learner" />
 </p>
 
 <p align="center">
@@ -43,11 +43,6 @@
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-legend?username=Shirishaaa08&mode=light&v=2026-11-11" />
   <img src="https://www.gitskins.com/api/section/map-legend?username=Shirishaaa08&mode=dark&v=2026-11-11" width="100%" alt="Languages on the map" />
 </picture>
-
-### Up close
-
-<a href="https://github.com/Shirishaaa08/Aurevix"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=Shirishaaa08&i=0&r=Aurevix&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=Shirishaaa08&i=0&r=Aurevix&mode=dark&v=2026-11-11" width="49%" alt="Aurevix: Gesture and voice-based interaction" /></picture></a> <a href="https://github.com/Shirishaaa08/minigpt-tinystories"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=Shirishaaa08&i=1&r=minigpt-tinystories&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=Shirishaaa08&i=1&r=minigpt-tinystories&mode=dark&v=2026-11-11" width="49%" alt="minigpt-tinystories: Small language-model experimentation" /></picture></a>
-<a href="https://github.com/Shirishaaa08/QueuePredictionSyste"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=Shirishaaa08&i=2&r=QueuePredictionSyste&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=Shirishaaa08&i=2&r=QueuePredictionSyste&mode=dark&v=2026-11-11" width="49%" alt="QueuePredictionSyste: Queue prediction project" /></picture></a> <a href="https://github.com/Shirishaaa08/smart_logistics"><picture><source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=Shirishaaa08&i=3&r=smart_logistics&mode=light&v=2026-11-11" /><img src="https://www.gitskins.com/api/section/map-card?username=Shirishaaa08&i=3&r=smart_logistics&mode=dark&v=2026-11-11" width="49%" alt="smart_logistics: Logistics-focused software project" /></picture></a>
 
 ---
 
