@@ -195,6 +195,7 @@
     <rect x="520" y="14" width="11" height="11" rx="2.5" fill="#24443A"/>
     <rect x="520" y="28" width="11" height="11" rx="2.5" fill="#5EEAD4"/>
     <rect x="520" y="42" width="11" height="11" rx="2.5" fill="#0F1F1A" stroke="#2A4A40" stroke-width="0.6"/>
+    <rect x="520" y="56" width="11" height="11" rx="2.5" fill="#0F1F1A" stroke="#2A4A40" stroke-width="0.6"/>
 
     <rect x="4.25" y="102" width="2.5" height="10" rx="1.25" fill="#99F6E4" opacity="0">
       <animate attributeName="y" values="102;0;0" keyTimes="0;0.18;1" dur="6s" repeatCount="indefinite"/>
@@ -261,7 +262,7 @@
   <g transform="translate(634, 64)">
     <rect x="0" y="0" width="238" height="48" rx="10" fill="#18302A" stroke="#2A4A40" stroke-width="1.2"/>
     <text x="16" y="29" fill="#A7C4BA" font-family="'Consolas', monospace" font-size="10" letter-spacing="0.8">CURRENT STREAK</text>
-    <text x="222" y="30" text-anchor="end" fill="#5EEAD4" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="800">2 days</text>
+    <text x="222" y="30" text-anchor="end" fill="#5EEAD4" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="800">0 days</text>
 
     <rect x="0" y="57" width="238" height="48" rx="10" fill="#18302A" stroke="#2A4A40" stroke-width="1.2"/>
     <text x="16" y="86" fill="#A7C4BA" font-family="'Consolas', monospace" font-size="10" letter-spacing="0.8">LONGEST STREAK</text>
