@@ -197,6 +197,7 @@
     <rect x="520" y="42" width="11" height="11" rx="2.5" fill="#0F1F1A" stroke="#2A4A40" stroke-width="0.6"/>
     <rect x="520" y="56" width="11" height="11" rx="2.5" fill="#0F1F1A" stroke="#2A4A40" stroke-width="0.6"/>
     <rect x="520" y="70" width="11" height="11" rx="2.5" fill="#0F1F1A" stroke="#2A4A40" stroke-width="0.6"/>
+    <rect x="520" y="84" width="11" height="11" rx="2.5" fill="#0F1F1A" stroke="#2A4A40" stroke-width="0.6"/>
 
     <rect x="4.25" y="102" width="2.5" height="10" rx="1.25" fill="#99F6E4" opacity="0">
       <animate attributeName="y" values="102;0;0" keyTimes="0;0.18;1" dur="6s" repeatCount="indefinite"/>
